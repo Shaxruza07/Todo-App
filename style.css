@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 3%, rgba(148, 187, 233, 1) 94%);
+    display: flex;
+    justify-content: center;
+    padding-top: 300px;
+}
+
+.box {
+    width: 560px;
+    height: 600px;
+    border-radius: 20px;
+    background: #EEAECA;
+    background: radial-gradient(circle, rgb(224, 186, 203) 0%, rgba(148, 188, 233, 0.377) 100%);
+    box-shadow: 0 4px 0 4px radial-gradient(circle, rgb(224, 186, 203) 0%);
+    overflow-y: scroll;
+}
+
+h1 {
+    color: white;
+    font-size: 50px;
+    padding-top: 50px;
+    padding-left: 70px;
+
+}
+
+#input {
+    font-size: 20px;
+    margin-top: 30px;
+    margin-left: 70px;
+    padding: 7px;
+    color: white;
+    background-color: radial-gradient(circle, rgb(224, 186, 203) 0%, rgb(148, 188, 233) 100%);
+    cursor: pointer;
+    border: 2px solid rgba(0, 0, 0, 0.55);
+}
+
+#btn {
+    padding: 6px;
+    font-size: 20px;
+    margin-left: 10px;
+    color: rgba(0, 0, 0, 0.603);
+    background-color: white;
+    border: 2px solid rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+}
+
+#btn:hover {
+    border: 2px solid black;
+}
+
+#del {
+    padding: 6px;
+    font-size: 20px;
+    margin-left: 10px;
+    color: rgba(0, 0, 0, 0.603);
+    background-color: white;
+    border: 2px solid rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+}
+
+#del:hover {
+    border: 2px solid black;
+}
+
+#p {
+font-size: 100px;
+}
+
+#lists {
+    color: rgba(0, 0, 0, 0.55);
+    font-size: 25px;
+    padding-left: 70px;
+    padding-top: 20px;
+    list-style: none;
+}
+
+#lists li {
+    background-color: white;
+    border-radius: 10px;
+    padding: 12px;
+    width: 420px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    font-size: 20px;
+    padding: 2px;
+    background-color: white;
+    border: 2px solid rgba(0,0, 0, 0.55);
+    color: rgba(0,0, 0, 0.55);
+}
+#error{
+    color:rgba(0,0, 0, 0.55);
+    padding: 5px;
+    text-align: center;
+    font-size: 20px;
+}
